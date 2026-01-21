@@ -1,0 +1,673 @@
+{
+    "company": {
+        "name": "نوبلز العقارية",
+        "name_en": "Nobles Properties",
+        "description": "شركة تطوير عقاري عالمية تأسست في دبي عام 2008",
+        "vision": "الشركة الأولى إقليمياً وعالمياً في تطوير أسلوب حياة فريد",
+        "mission": "نبتكر مفاهيم غير مسبوقة في صناعة العقار، ونرسم آفاقاً جديدة للأداء المتميز"
+    },
+    "projects": [
+        {
+            "id": 1,
+            "order": 1,
+            "name": "مدينة عمّان اللوجستية والصناعية",
+            "name_en": "ALIC Logistic & Industrial City - Al Muwaqqar",
+            "tagline": "حيث الموقع الاستثنائي ..والاستثمار الأمثل",
+            "headline": "الأقرب إلى كل ما يهم عملك",
+            "slug": "alic-almuwaqqar",
+            "type": "صناعي ولوجستي",
+            "type_en": "Industrial & Logistics",
+            "location": "جنوب عمّان، طريق عمان التنموي",
+            "location_en": "South Amman, Amman Development Corridor",
+            "address": "طريق عمان التنموي - جنوب عمان - الموقر - الذهيبة الغربية",
+            "status": "قيد التطوير",
+            "status_en": "Under Development",
+            "active": true,
+            "featured": true,
+            "completion_percentage": 5,
+            "total_units": 50,
+            "sold_units": 0,
+            "available_units": 50,
+            "total_area": "525,000 م²",
+            "leasable_area": "400,000 م²",
+            "unit_sizes": "قطع 2,000 م² | قطع 3,000 م² | قطع 2,750 م² | قطع 2,716 م² | قطع 2,548 م² | قطع 6,641 م² | قطع 6,048 م²",
+            "start_date": "2025-01-01",
+            "expected_completion": "2027-12-31",
+            "description": "من قلب الأردن، تُطل مدينة عمان اللوجستية والصناعية لتجسّد رؤية حديثة للاستثمار والتنمية الصناعية في المنطقة. تشكّل منصة متكاملة تجمع بين التصنيع والتخزين والتوزيع، ضمن منظومة تدعم النمو والتوسع المستقبلي مستفيدة من موقع استراتيجي واستثنائي يربطك بمطار الملكة علياء الدولي والمراكز اللوجستية والموانئ، ما يجعلها مركز عبور بين الأسواق المحلية والإقليمية والعالمية.",
+            "description_en": "From the heart of Jordan, Amman Logistics and Industrial City emerges to embody a modern vision for investment and industrial development in the region. It forms an integrated platform combining manufacturing, storage, and distribution, within a system that supports future growth and expansion, benefiting from a strategic and exceptional location connecting you to Queen Alia International Airport, logistics centers, and ports.",
+            "project_vision": "ALIC.. هنا يبدأ مستقبل الاستثمار الصناعي في الأردن",
+            "project_mission": "هنا تتحوّل المسافات إلى فرص، وتتقاطع البنية التحتية المتقدمة مع الخبرة المحلية والشراكات العالمية، في مشروع صمم ليفتح الطريق نحو مستقبل صناعي مزدهر من عمان إلى العالم.",
+            "investment_environment": "الاستثمار يحتاج إلى مكان يجمع بين الاستقرار والانفتاح الاقتصادي، ويقدم بيئة تدعمها اتفاقيات تجارية واسعة، وبنية تحتية متطورة، وكفاءات بشرية مؤهلة.",
+            "infrastructure_title": "بنية تحتية حديثة جاهزة لبدء أعمالك",
+            "zoning_title": "تنظيم أراضٍ متنوّع يخدم جميع القطاعات",
+            "target_sectors": [
+                "مستودعات",
+                "منطقة لوجستية",
+                "صناعات متوسطة",
+                "تجاري",
+                "صناعات خفيفة",
+                "خدمات عامة"
+            ],
+            "competitive_advantages": [
+                "موقع استراتيجي يربطك بمطار الملكة علياء والمناطق الصناعية والمراكز الجمركية",
+                "سند ملكية مستقل لكل قطعة أرض",
+                "إدارة تشغيلية محترفة وخدمات أمنية على مدار الساعة",
+                "خيارات تمويل وتأجير ميسرة - أقساط حتى 36 شهراً بدون فوائد",
+                "تخفيض 50% من ضريبة الدخل لمدة 5-10 سنوات",
+                "إعفاء كامل أو جزئي من الرسوم الجمركية وضريبة المبيعات",
+                "نظام بناء مرن - ارتفاع حتى 18 متراً ونسبة بناء 50%"
+            ],
+            "features": [
+                "أراضٍ صناعية باستخدامات متعددة",
+                "مخازن ومستودعات جاهزة تناسب احتياجات التصنيع والتخزين",
+                "تنوع استخدامات الأراضي (صناعات خفيفة، متوسطة، خدمية، تجارية)",
+                "نظام بناء مرن يتيح إقامة منشآت بارتفاع يصل إلى 18 متراً",
+                "نسبة بناء تغطي 50% من مساحة الأرض",
+                "قرب من ممر عمان التنموي وشارع المطار",
+                "سهولة الوصول للشحن الجوي ومطار الملكة علياء الدولي"
+            ],
+            "amenities": [
+                "إدارة متكاملة للمدينة تشمل التشغيل والصيانة",
+                "خدمات النظافة والصيانة الدورية",
+                "بيئة آمنة وحراسة على مدار الساعة",
+                "أسوار وبوابات مراقبة بنظام أمني متكامل",
+                "مرافق خدمية متكاملة",
+                "مواقف سيارات واسعة"
+            ],
+            "infrastructure": {
+                "roads": "شبكة طرق واسعة بعرض 14-24 متراً",
+                "electricity": "بنية تحتية كهربائية متكاملة",
+                "water": "شبكة مياه متكاملة",
+                "sewage": "نظام صرف صحي حديث",
+                "telecom": "شبكة اتصالات متطورة",
+                "security": "نظام أمني متكامل وحراسة 24/7"
+            },
+            "investment_incentives": {
+                "tax_reduction": "تخفيض 50% من ضريبة الدخل لمدة 5-10 سنوات من تاريخ التشغيل",
+                "customs_exemption": "إعفاء كامل أو جزئي من الرسوم الجمركية وضريبة المبيعات",
+                "government_priority": "أولوية في الحصول على الخدمات والبنية التحتية من الجهات الحكومية",
+                "financing": "أقساط حتى 36 شهراً بدون فوائد (0%)"
+            },
+            "nearby_landmarks": [
+                "ممر عمان التنموي",
+                "شارع المطار", 
+                "القسطل",
+                "الطنيب",
+                "الشحن الجوي",
+                "مطار الملكة علياء الدولي",
+                "قصر المشتى"
+            ],
+            "images": {
+                "main": "ALIC.png",
+                "gallery": []
+            },
+            "monthly_progress": [],
+            "phases": [
+                {
+                    "name": "المرحلة الأولى - الأعمال التمهيدية",
+                    "status": "قيد التنفيذ",
+                    "completion_percentage": 20,
+                    "start_date": "2025-01",
+                    "end_date": "2025-06"
+                },
+                {
+                    "name": "المرحلة الثانية - البنية التحتية",
+                    "status": "مخطط",
+                    "completion_percentage": 0,
+                    "start_date": "2025-07",
+                    "end_date": "2026-06"
+                },
+                {
+                    "name": "المرحلة الثالثة - المباني اللوجستية",
+                    "status": "مخطط",
+                    "completion_percentage": 0,
+                    "start_date": "2026-07",
+                    "end_date": "2027-06"
+                },
+                {
+                    "name": "المرحلة الرابعة - التشغيل",
+                    "status": "مخطط",
+                    "completion_percentage": 0,
+                    "start_date": "2027-07",
+                    "end_date": "2027-12"
+                }
+            ],
+            "financial_data": {
+                "total_investment": 150000000,
+                "land_cost": 30000000,
+                "construction_cost": 100000000,
+                "marketing_cost": 5000000,
+                "other_costs": 15000000
+            },
+            "sales_data": {
+                "total_revenue": 0,
+                "units_sold_value": 0,
+                "average_price_per_unit": 0,
+                "rental_price_range": "5-15 دينار/م² شهرياً"
+            },
+            "contact": {
+                "phone": "+962 (06) 5546161",
+                "email": "info@noblesproperties.com",
+                "sales_email": "alic@noblesproperties.com"
+            }
+        },
+        {
+            "id": 3,
+            "order": 3,
+            "name": "مرتفعات الدانة",
+            "name_en": "Dana Heights",
+            "slug": "dana-heights",
+            "type": "سكني متعدد الاستخدامات",
+            "type_en": "Mixed-Use Residential",
+            "location": "طريق المطار، مقابل أمواج عمان، عمان، الأردن",
+            "location_en": "Airport Road, in front of Amman waves, Amman, Jordan",
+            "address": "طريق المطار، مقابل أمواج عمان، عمان، الأردن",
+            "status": "قريباً",
+            "status_en": "Coming Soon",
+            "active": false,
+            "featured": false,
+            "completion_percentage": 12,
+            "total_units": 431,
+            "sold_units": 36,
+            "available_units": 395,
+            "total_area": "83,840 م²",
+            "unit_sizes": "سكني: 126,165 م² | شقق فندقية: 14,794 م² | تجاري: 41,844 م² | مرافق: 3,038 م²",
+            "start_date": "2024-04-15",
+            "expected_completion": "2027-03-30",
+            "description": "مشروع مرتفعات الدانة هو مشروع سكني متعدد الاستخدامات يقع على طريق المطار مقابل أمواج عمان. يمتد على مساحة إجمالية تبلغ 83,840 متر مربع، ويضم 431 وحدة سكنية بمساحة إجمالية 126,165 متر مربع، وشقق فندقية بمساحة 14,794 متر مربع، ومساحات تجارية بمساحة 41,844 متر مربع، ومرافق خدمية بمساحة 3,038 متر مربع.",
+            "features": [
+                "431 وحدة سكنية متنوعة",
+                "شقق فندقية بمساحة 14,794 م²",
+                "مساحات تجارية بمساحة 41,844 م²",
+                "مرافق خدمية متكاملة"
+            ],
+            "amenities": [
+                "ساحة لعب للأطفال",
+                "مركز مجتمعي للفعاليات",
+                "مسارات دراجات وممشى صحي"
+            ],
+            "images": {
+                "main": "Abdoun pearl.png",
+                "gallery": []
+            },
+            "financial_data": {
+                "total_investment": 86000000,
+                "land_cost": 19000000,
+                "construction_cost": 54000000,
+                "marketing_cost": 4000000,
+                "other_costs": 9000000
+            },
+            "sales_data": {
+                "total_revenue": 0,
+                "units_sold_value": 11200000,
+                "average_price_per_unit": 420000
+            }
+        },
+        {
+            "id": 2,
+            "order": 2,
+            "name": "موتور سيتي",
+            "name_en": "Motor City",
+            "tagline": "أول مدينة سيارات متكاملة في الأردن والمشرق العربي",
+            "headline": "وجهتك الشاملة لعالم السيارات",
+            "slug": "automotive-city",
+            "type": "تجاري وخدمي ولوجستي",
+            "type_en": "Commercial, Services & Logistics",
+            "location": "الماضونة، عمان - مجاور لمركز جمارك عمان الجديد",
+            "location_en": "Al-Madounah, Amman - Adjacent to new Amman Customs Center",
+            "address": "منطقة أحد، شرق عمان، بالقرب من مركز جمارك عمان",
+            "status": "قيد التطوير",
+            "status_en": "Under Development",
+            "active": true,
+            "featured": true,
+            "completion_percentage": 0,
+            "total_units": 757,
+            "sold_units": 0,
+            "available_units": 757,
+            "total_area": "914,000 م²",
+            "total_area_dunums": "914 دونم",
+            "leasable_area": "508,000 م²",
+            "business_model": "تأجير فقط - لا يوجد بيع",
+            "business_model_en": "Leasing-based only - No Sales",
+            "land_distribution": {
+                "showrooms_with_roads": "508 دونم",
+                "showrooms_without_roads": "344 دونم",
+                "roads_within_showrooms": "164 دونم (32%)",
+                "free_zone": "278.5 دونم",
+                "service_area": "127.5 دونم"
+            },
+            "plot_types": {
+                "A_plus": {"name": "Showroom A+", "count": 37},
+                "A": {"name": "Showroom A", "count": 105},
+                "B": {"name": "Showroom B", "count": 78},
+                "C": {"name": "Showroom C", "count": 119},
+                "D": {"name": "Showroom D", "count": 141},
+                "E": {"name": "Showroom E", "count": 277}
+            },
+            "unit_sizes": "قطع A+: 2,000+ م² | قطع A: 1,100-1,300 م² | قطع B: 700-900 م² | قطع C: 600-750 م² | قطع D: 490-630 م² | قطع E: 375-490 م²",
+            "start_date": "2025-01-01",
+            "expected_completion": "2027-12-31",
+            "masterplan_status": "معتمد نهائياً (REV-10)",
+            "masterplan_status_en": "Final and Approved (REV-10)",
+            "description": "موتور سيتي هي أول مدينة سيارات متكاملة في الأردن والمشرق العربي. تقع في الماضونة، عمان، مجاور لمركز جمارك عمان الجديد، وتمتد على مساحة 914 دونم. تهدف إلى تجميع جميع معارض السيارات والوكالات المعتمدة والخدمات ذات الصلة في وجهة واحدة مصممة خصيصاً، مما يخلق منظومة سيارات حديثة وفعالة ومتمحورة حول العميل.",
+            "description_en": "Motor City is Jordan's and the Levant's first fully integrated automotive city. Located in Al-Madounah, Amman, adjacent to the new Amman Customs Center, the project spans 914 dunums. It aims to centralize all automobile showrooms, authorized agencies, and related services in one purpose-built destination, creating a modern, efficient, and customer-centric automotive ecosystem.",
+            "project_vision": "بناء مدينة سيارات عالمية المستوى، منظمة ومستدامة، تضع معياراً جديداً للأردن والمشرق العربي",
+            "project_vision_en": "To build a world-class, highly organized, and sustainable automotive city setting a new benchmark for Jordan and the Levant",
+            "project_mission": "تحويل تجربة شراء السيارات وامتلاكها وصيانتها للعملاء والمستثمرين من خلال دمج جميع الوظائف المتعلقة بالسيارات والخدمات الحكومية في وجهة متكاملة واحدة تعزز الكفاءة والامتثال والابتكار",
+            "project_mission_en": "To transform the car-buying, ownership, and servicing experience for customers and investors by consolidating all automotive functions and government services into one integrated destination",
+            "investment_environment": "يمثل موتور سيتي أهمية وطنية وإقليمية كبيرة، حيث يعمل كمحرك رئيسي لاستراتيجية التحول الاقتصادي في الأردن من خلال تنظيم قطاع السيارات وتقليل الازدحام وتحفيز الاستثمار",
+            "infrastructure_title": "بنية تحتية متطورة جاهزة لخدمة قطاع السيارات",
+            "zoning_title": "ثلاث مناطق رئيسية متخصصة",
+            "partners": [
+                "مجموعة نوبلز (Nobles Group)",
+                "عمان فيجن للاستثمار (AVID)",
+                "أمانة عمان الكبرى (GAM)"
+            ],
+            "partners_en": [
+                "Nobles Group",
+                "Amman Vision Investment and Development (AVID)",
+                "Greater Amman Municipality (GAM)"
+            ],
+            "core_components": [
+                {
+                    "name": "منطقة المعارض والوكالات",
+                    "name_en": "Automobile Showrooms District",
+                    "area": "508 دونم",
+                    "description": "مجموعات للوكالات المعتمدة ومعارض متعددة العلامات التجارية ومعارض السيارات الكهربائية"
+                },
+                {
+                    "name": "المنطقة الحرة",
+                    "name_en": "Free Zone",
+                    "area": "278.5 دونم",
+                    "description": "منطقة جمركية مؤمنة للاستيراد والتصدير والتخزين وعمليات البيع بالجملة"
+                },
+                {
+                    "name": "منطقة الخدمات",
+                    "name_en": "Service Zone",
+                    "area": "127.5 دونم",
+                    "description": "ورش صيانة ومراكز فحص وقطع غيار وخدمات دعم"
+                }
+            ],
+            "target_sectors": [
+                "الوكالات المعتمدة والمعارض",
+                "معارض السيارات المستعملة",
+                "محلات قطع الغيار والإكسسوارات",
+                "مراكز الصيانة والفحص",
+                "مكاتب التأمين والتمويل والتسجيل",
+                "فروع الخدمات الحكومية (جمارك، ترخيص، مرور)"
+            ],
+            "target_sectors_en": [
+                "Authorized agencies and dealerships",
+                "Used car showrooms",
+                "Spare parts and accessories retailers",
+                "Maintenance and inspection centers",
+                "Insurance, financing, and registration offices",
+                "Government service branches (Customs, Licensing, Traffic)"
+            ],
+            "competitive_advantages": [
+                "موقع استراتيجي مجاور لمركز جمارك عمان الجديد",
+                "أول مدينة سيارات متكاملة في الأردن والمشرق",
+                "لا يوجد منافس مباشر في الأردن",
+                "دمج المنطقة الحرة والسوق المحلي ومنطقة الخدمات",
+                "شراكة حكومية مع أمانة عمان الكبرى",
+                "دعم خطة نقل المعارض من داخل عمان",
+                "بنية تحتية جاهزة ومتكاملة"
+            ],
+            "competitive_advantages_en": [
+                "Strategic location adjacent to new Amman Customs Center",
+                "First integrated automotive city in Jordan and Levant",
+                "No direct competitor in Jordan",
+                "Combines free zone, local market, and service cluster",
+                "Government partnership with Greater Amman Municipality",
+                "Supports showroom relocation plan from Amman",
+                "Ready and integrated infrastructure"
+            ],
+            "market_analysis": {
+                "study_by": "Namaa Consulting",
+                "study_date": "مارس 2025",
+                "total_dealerships_surveyed": 363,
+                "key_findings": [
+                    "أكثر من 350 معرض نشط حالياً في مناطق متفرقة من عمان",
+                    "غالبية المواقع تواجه تحديات: مواقف محدودة، إيجارات مرتفعة، غياب التنظيم",
+                    "50% من المستطلعين يتوقعون نمواً في مبيعات السيارات الكهربائية خلال 5 سنوات",
+                    "أكثر من 60% أبدوا استعدادهم للانتقال لمدينة سيارات موحدة"
+                ],
+                "key_findings_en": [
+                    "Over 350 active dealerships currently operate across scattered areas in Amman",
+                    "Majority of locations face challenges: limited parking, high rents, lack of regulation",
+                    "50% of surveyed dealers expect growth in EV sales within five years",
+                    "More than 60% expressed willingness to relocate to a unified automotive city"
+                ]
+            },
+            "features": [
+                "757 قطعة معرض بتصنيفات متنوعة (A+ إلى E)",
+                "منطقة حرة جمركية للاستيراد والتصدير",
+                "منطقة خدمات متكاملة للصيانة والفحص",
+                "مرافق تجارية وعامة (بنوك، تأمين، مطاعم، مسجد)",
+                "بنية تحتية ذكية متكاملة",
+                "منطقة شاحنات ثقيلة",
+                "منطقة لعب أطفال ونوافير مياه ومناطق جلوس"
+            ],
+            "features_en": [
+                "757 showroom plots with varied classifications (A+ to E)",
+                "Customs-bonded free zone for import/export",
+                "Integrated service zone for maintenance and inspection",
+                "Commercial & public facilities (banks, insurance, restaurants, mosque)",
+                "Integrated smart infrastructure",
+                "Heavy trucks area",
+                "Kids area, water fountains, and sitting areas"
+            ],
+            "amenities": [
+                "محطات وقود",
+                "بنية تحتية لشحن السيارات الكهربائية",
+                "مسجد",
+                "مطاعم ومقاهي",
+                "بنوك ومكاتب تأمين",
+                "مكاتب حكومية (جمارك، ترخيص، مرور)",
+                "منطقة لعب أطفال",
+                "نوافير مياه ومناطق جلوس"
+            ],
+            "infrastructure": {
+                "roads": "شبكة طرق داخلية بعرض 22-30 متراً",
+                "roads_en": "Internal road network 22-30m wide",
+                "electricity": "أنظمة الطاقة والمياه والاتصالات",
+                "water": "شبكة مياه متكاملة ونظام صرف مياه أمطار",
+                "sewage": "نظام صرف صحي حديث",
+                "telecom": "أنظمة الاتصالات والتقنية الذكية",
+                "security": "شبكة أمن وكاميرات مراقبة CCTV ونظام تحكم بالدخول",
+                "lighting": "إضاءة ذكية"
+            },
+            "investment_incentives": {
+                "business_model": "نظام تأجير طويل الأمد فقط - لا يوجد بيع",
+                "revenue_streams": [
+                    "تأجير قطع المعارض (A+, A, B, C, D, E)",
+                    "تأجير ساحات المنطقة الحرة للاستيراد والتصدير والتخزين",
+                    "تأجير قطع الخدمات للورش والمطاعم",
+                    "رسوم الصيانة والإدارة السنوية"
+                ]
+            },
+            "nearby_landmarks": [
+                "مركز جمارك عمان الجديد",
+                "ممر عمان التنموي",
+                "تقاطع الماضونة",
+                "محطة شرق عمان للطاقة",
+                "AM Solar"
+            ],
+            "nearby_landmarks_en": [
+                "New Amman Customs Center",
+                "Amman Development Corridor",
+                "Madouna Interchange",
+                "Amman East Power Plant",
+                "AM Solar"
+            ],
+            "images": {
+                "main": "Car City.png",
+                "gallery": []
+            },
+            "monthly_progress": [],
+            "phases": [
+                {
+                    "name": "المرحلة الأولى",
+                    "name_en": "Phase 1",
+                    "status": "مخطط",
+                    "completion_percentage": 0,
+                    "plots": "150 قطعة"
+                },
+                {
+                    "name": "المرحلة الثانية",
+                    "name_en": "Phase 2",
+                    "status": "مخطط",
+                    "completion_percentage": 0,
+                    "plots": "308 قطعة"
+                },
+                {
+                    "name": "المرحلة الثالثة",
+                    "name_en": "Phase 3",
+                    "status": "مخطط",
+                    "completion_percentage": 0,
+                    "plots": "266 قطعة"
+                }
+            ],
+            "financial_data": {
+                "note": "سيتم تطويرها بشكل منفصل - تشمل CAPEX و OPEX وتوقعات التدفق النقدي وإيرادات التأجير وتحليل العائد على الاستثمار"
+            },
+            "sales_data": {
+                "note": "نموذج العمل قائم على التأجير فقط - لا يوجد بيع"
+            },
+            "risks_and_mitigation": {
+                "regulatory_delays": "التنسيق الوثيق مع أمانة عمان وAVID للحفاظ على الجداول الزمنية",
+                "market_volatility": "أسعار تأجير مرنة وطرح مرحلي",
+                "infrastructure_cost": "هندسة القيمة وعقود موردين طويلة الأمد",
+                "economic_conditions": "مزيج متنوع من المستأجرين (تجزئة، خدمات، منطقة حرة)",
+                "ev_transition": "دمج شواحن السيارات الكهربائية والطاقة الخضراء مبكراً"
+            },
+            "contact": {
+                "phone": "+962 (06) 5546161",
+                "email": "info@noblesproperties.com",
+                "sales_email": "motorcity@noblesproperties.com"
+            }
+        },
+        {
+            "id": 7,
+            "order": 4,
+            "name": "JoLIC جوليك - مدينة الأردن اللوجستية والصناعية",
+            "name_en": "JoLIC Logistic & Industrial City",
+            "slug": "jolic-mafraq",
+            "type": "صناعي",
+            "type_en": "Industrial",
+            "location": "محافظة المفرق، شمال شرق عمّان، على الطريق الدولي الرابط بين الأردن وسوريا والسعودية والعراق",
+            "location_en": "Mafraq Governorate, northeast of Amman, strategically located on the international highway linking Jordan with Syria, Saudi Arabia, and Iraq",
+            "address": "محافظة المفرق، شمال شرق عمّان، على الطريق الدولي الرابط بين الأردن وسوريا والسعودية والعراق",
+            "status": "قريباً",
+            "status_en": "Coming Soon",
+            "active": false,
+            "featured": true,
+            "completion_percentage": 0,
+            "total_units": 0,
+            "sold_units": 0,
+            "available_units": 0,
+            "total_area": "1,700,000 م²",
+            "unit_sizes": "مناطق صناعية وحلول تخزين مرنة لشركات الخدمات اللوجستية المتقدمة",
+            "start_date": "2026-01-01",
+            "expected_completion": "2029-12-31",
+            "description": "مدينة جوليك اللوجستية والصناعية في المفرق توفر منصة إقليمية للتوزيع العابر للحدود مع بوابة 3PL متكاملة تربط الأردن بدول الجوار عبر الطريق الدولي. إطلاق المشروع: 2026",
+            "description_en": "JoLIC Logistic & Industrial City creates a regional cross-border distribution platform with an integrated 3PL gateway linking Jordan to neighboring countries via the international highway. Project Launch: 2026",
+            "features": [
+                "قرب مباشر من سكة الحديد المقترحة وخطوط الشحن الدولية",
+                "محطة لوجستية متعددة الوسائط تربط النقل البري والجوي",
+                "مناطق حرة تدعم الاستيراد وإعادة التصدير"
+            ],
+            "amenities": [
+                "مركز تحكم وتشغيل إقليمي",
+                "حاضنة أعمال صناعية ولوجستية",
+                "مساكن للعمال وخدمات دعم متكاملة"
+            ],
+            "images": {
+                "main": "JOLIC.png",
+                "gallery": []
+            },
+            "monthly_progress": [],
+            "phases": [
+                {
+                    "name": "التصميم الرئيسي",
+                    "status": "قيد الإعداد",
+                    "completion_percentage": 15
+                },
+                {
+                    "name": "أعمال البنية التحتية",
+                    "status": "مخطط",
+                    "completion_percentage": 0
+                }
+            ],
+            "financial_data": {
+                "total_investment": 0,
+                "land_cost": 0,
+                "construction_cost": 0,
+                "marketing_cost": 0,
+                "other_costs": 0
+            },
+            "sales_data": {
+                "total_revenue": 0,
+                "units_sold_value": 0,
+                "average_price_per_unit": 0
+            },
+            "contact": {
+                "phone": "+962 (06) 5546161",
+                "email": "info@noblesproperties.com"
+            }
+        },
+        {
+            "id": 4,
+            "order": 5,
+            "name": "لؤلؤة عبدون",
+            "name_en": "Abdoun Pearl",
+            "slug": "abdoun-pearl",
+            "type": "سكني",
+            "type_en": "Residential",
+            "location": "عبدون، عمان، الأردن",
+            "location_en": "Abdoun, Amman, Jordan",
+            "address": "عبدون الجنوبي، قرب السفارة الأمريكية، عمان",
+            "status": "قريباً",
+            "status_en": "Coming Soon",
+            "active": false,
+            "featured": false,
+            "completion_percentage": 18,
+            "total_units": 64,
+            "sold_units": 9,
+            "available_units": 55,
+            "total_area": "22,500 م²",
+            "unit_sizes": "180-420 م²",
+            "start_date": "2024-07-10",
+            "expected_completion": "2026-12-20",
+            "description": "لؤلؤة عبدون عبارة عن مبانٍ سكنية منخفضة الارتفاع تضم فللاً وشقق دوبلكس بتصاميم فاخرة وحدائق خاصة لكل وحدة ومساحات لاستضافة الضيوف.",
+            "features": [
+                "إطلالات مفتوحة على وادي عبدون",
+                "مصاعد خاصة للوحدات البنتهاوس",
+                "غرف خدم وغسيل منفصلة"
+            ],
+            "amenities": [
+                "خدمات كونسيرج شخصية",
+                "نادي صحي للسيدات والرجال",
+                "قاعات استقبال خارجية"
+            ],
+            "images": {
+                "main": "Abdoun pearl.png",
+                "gallery": []
+            },
+            "financial_data": {
+                "total_investment": 124000000,
+                "land_cost": 47000000,
+                "construction_cost": 62000000,
+                "marketing_cost": 5000000,
+                "other_costs": 10000000
+            },
+            "sales_data": {
+                "total_revenue": 0,
+                "units_sold_value": 22500000,
+                "average_price_per_unit": 1125000
+            }
+        },
+        {
+            "id": 5,
+            "order": 6,
+            "name": "نوبلز هايتس السكني",
+            "name_en": "Nobles Heights Residential",
+            "slug": "nobles-heights",
+            "type": "سكني",
+            "type_en": "Residential",
+            "location": "ماهيس، الأردن",
+            "location_en": "Mahis, Jordan",
+            "address": "طريق وادي السير، تلة القاديسية، ماهيس",
+            "status": "قريباً",
+            "status_en": "Coming Soon",
+            "active": false,
+            "featured": false,
+            "completion_percentage": 10,
+            "total_units": 320,
+            "sold_units": 40,
+            "available_units": 280,
+            "total_area": "72,000 م²",
+            "unit_sizes": "110-260 م²",
+            "start_date": "2024-02-01",
+            "expected_completion": "2027-09-30",
+            "description": "نوبلز هايتس يوفر مساكن متدرجة على سفوح جبال ماهيس مع حدائق خاصة ومرافق رياضية وأمن مجتمعي على مدار الساعة.",
+            "features": [
+                "شقق بحدائق خاصة وشرفات واسعة",
+                "مبانٍ موفرة للطاقة مع أنظمة عزل متقدمة",
+                "مجمع خدمات يومية يضم عيادات ومتاجر"
+            ],
+            "amenities": [
+                "نادي عائلي",
+                "ملاعب متعددة الاستخدام",
+                "منطقة حفلات خارجية"
+            ],
+            "images": {
+                "main": "Nobles Heights Residential Development.png",
+                "gallery": []
+            },
+            "financial_data": {
+                "total_investment": 98000000,
+                "land_cost": 28000000,
+                "construction_cost": 58000000,
+                "marketing_cost": 4500000,
+                "other_costs": 7500000
+            },
+            "sales_data": {
+                "total_revenue": 0,
+                "units_sold_value": 16800000,
+                "average_price_per_unit": 420000
+            }
+        },
+        {
+            "id": 6,
+            "order": 7,
+            "name": "أبو علاندا",
+            "name_en": "Abu Alanda",
+            "slug": "abu-alanda",
+            "type": "سكني",
+            "type_en": "Residential",
+            "location": "أبو علاندا، عمان، الأردن",
+            "location_en": "Abu Alanda, Amman, Jordan",
+            "address": "أبو علاندا، شارع القدس، عمان",
+            "status": "قريباً",
+            "status_en": "Coming Soon",
+            "active": false,
+            "featured": false,
+            "completion_percentage": 15,
+            "total_units": 220,
+            "sold_units": 28,
+            "available_units": 192,
+            "total_area": "49,500 م²",
+            "unit_sizes": "90-180 م²",
+            "start_date": "2024-01-20",
+            "expected_completion": "2026-05-15",
+            "description": "مشروع أبو علاندا يوفّر شققاً ميسّرة للعائلات الشابة مع مساحات مجتمعية وحديقة مركزية ومراكز تعليمية قريبة.",
+            "features": [
+                "تصميم وحدات قابلة للتوسعة",
+                "مواقف مظللة لكل شقة",
+                "نظام مراقبة ودخول ذكي"
+            ],
+            "amenities": [
+                "مدرسة ابتدائية خاصة",
+                "مركز صحي مجتمعي",
+                "حديقة مركزية"
+            ],
+            "images": {
+                "main": "abuu.png",
+                "gallery": []
+            },
+            "financial_data": {
+                "total_investment": 75000000,
+                "land_cost": 15000000,
+                "construction_cost": 48000000,
+                "marketing_cost": 3500000,
+                "other_costs": 8500000
+            },
+            "sales_data": {
+                "total_revenue": 0,
+                "units_sold_value": 9800000,
+                "average_price_per_unit": 350000
+            }
+        }
+    ]
+}
